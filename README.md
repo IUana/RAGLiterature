@@ -1,6 +1,6 @@
-# PaperSight
+# RAGLiterature
 
-PaperSight is a RAG-based academic paper reading assistant built with Streamlit, LangChain, FAISS, and Ollama.
+RAGLiterature is a RAG-based academic paper reading assistant built with Streamlit, LangChain, FAISS, and Ollama.
 
 ## Features
 
@@ -67,4 +67,3 @@ streamlit run app.py
 ## Notes on Python 3.13 + FAISS
 
 If `faiss-cpu` fails to install on Python 3.13 in your environment, switch to Python 3.11 and reinstall dependencies while keeping the same project code and configuration.
-
